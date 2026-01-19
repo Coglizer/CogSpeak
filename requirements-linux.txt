@@ -1,0 +1,13 @@
+# Cog Speak - Linux Dependencies
+faster-whisper>=1.0.0
+pynput>=1.7.6
+sounddevice>=0.4.6
+numpy>=1.24.0
+pystray>=0.19.5
+Pillow>=10.0.0
+
+# Note: Linux also requires system packages:
+# - For X11: xclip or xsel (clipboard), xdotool (paste simulation)
+# - For Wayland: wl-clipboard (wl-copy), wtype or ydotool (paste simulation)
+# - PortAudio library: libportaudio2 (for sounddevice)
+# - Tkinter: python3-tk (for settings UI)
